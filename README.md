@@ -37,6 +37,11 @@
 
 ---
 
+## 📜 Certifications
+🔗 https://drive.google.com/drive/folders/1Msx7S1xURXczQ-eyyGfm-U4GAgZ43X4X
+
+---
+
 ## 📫 Connect with Me
 - 📧 pawasgavande@gmail.com  
 - 💼 LinkedIn: https://www.linkedin.com/in/pawas-gavande-459826258/
