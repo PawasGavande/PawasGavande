@@ -1,6 +1,6 @@
 # Hi 👋, I'm Pawas Gavande
 
-🎓 Final Year Computer Science Engineering Student (Class of 2026)  
+🎓 Computer Science Engineering Graduate (Class of 2026)  
 ☁️ AWS Certified Solutions Architect – Associate  
 ☁️ AWS Certified Cloud Practitioner  
 🗄️ Microsoft Certified: SQL AI Developer Associate  
