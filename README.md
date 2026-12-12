@@ -152,8 +152,6 @@ I enjoy solving real-world engineering problems through automation, cloud techno
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PawasGavande&show_icons=true&theme=tokyonight)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PawasGavande&layout=compact&theme=tokyonight)
 
 ---
